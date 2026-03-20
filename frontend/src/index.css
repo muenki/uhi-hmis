@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+:root {
+  --bg: #070b18;
+  --bg2: #0c1220;
+  --bg3: #111827;
+  --surface: #161f35;
+  --surface2: #1c2840;
+  --border: rgba(99,140,255,0.1);
+  --border2: rgba(99,140,255,0.2);
+  --primary: #4f7cff;
+  --primary-light: #7da0ff;
+  --primary-glow: rgba(79,124,255,0.22);
+  --teal: #00d4b4;
+  --teal-glow: rgba(0,212,180,0.18);
+  --amber: #ffb84d;
+  --amber-glow: rgba(255,184,77,0.18);
+  --rose: #ff5b7a;
+  --rose-glow: rgba(255,91,122,0.18);
+  --violet: #a78bfa;
+  --green: #34d399;
+  --green-glow: rgba(52,211,153,0.18);
+  --text: #e2eaff;
+  --text2: #8899bb;
+  --text3: #4a5a7a;
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --r: 10px; --r2: 14px;
+  --shadow: 0 4px 24px rgba(0,0,0,0.4);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height:100%; width:100%; font-family:var(--font-body); background:var(--bg); color:var(--text); font-size:14px; line-height:1.6; overflow:hidden; }
+::-webkit-scrollbar { width:4px; height:4px; }
+::-webkit-scrollbar-track { background:transparent; }
+::-webkit-scrollbar-thumb { background:var(--surface2); border-radius:99px; }
+button { cursor:pointer; font-family:var(--font-body); }
+input, select, textarea { font-family:var(--font-body); }
+@keyframes fadeIn { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+@keyframes spin { to{transform:rotate(360deg)} }
+@keyframes slideIn { from{opacity:0;transform:translateX(-12px)} to{opacity:1;transform:translateX(0)} }
+.animate-in { animation: fadeIn 0.3s ease both; }
